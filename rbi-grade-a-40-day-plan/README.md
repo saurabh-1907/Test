@@ -3,6 +3,8 @@
 **Exam:** Mon 18 Jan 2027 (CBT) · **Start:** Thu 10 Dec 2026 · **Budget:** 4 hours a day, 100–150 questions a day
 **Travel window:** 17 Dec to ~15 Jan at home, so most practice runs on phone or laptop through mock-test apps.
 
+See also: [Pay and perks](PAY_AND_PERKS.md)
+
 ---
 
 ## 1. Exam pattern (what you are training for)
