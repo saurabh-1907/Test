@@ -362,16 +362,16 @@
 
 ## Section V: Descriptive English
 
-### Q.1 Essay: how it will be judged
+### Q.1 and Q.2 Essays: how they will be judged
 Examiners usually look for: a clear introduction that states your position; 2–3 body paragraphs, each with one idea and a supporting fact or example; a balanced view (benefits and limits); and a short conclusion. Correct grammar, varied sentences and staying within the word limit carry marks.
 
-**Points you could use for topic (a):**
+**Points you could use for Q.1 (a):**
 - Causes: food prices (CPI food inflation was 8.94% in Oct 2026), weather effects, fuel and global prices, strong demand (RBI projects 7.5% GDP growth for FY27).
 - RBI response: repo raised to 5.50% (Oct) and 6.00% (Dec 2026); stance 'calibrated tightening'; target 4% ± 2%.
 - Limits: interest rates work slowly and do little against supply shocks such as vegetable prices; need supply-side steps (storage, imports, buffer stocks).
 - Conclusion: rate hikes help anchor expectations, but must be combined with government action on food supply.
 
-### Q.2 Précis: model answer (about 80 words)
+### Q.3 Précis: model answer (about 80 words)
 **Title: Data-Driven Credit for Small Businesses**
 
 Many small and medium enterprises cannot get bank loans because they lack audited accounts, collateral and credit histories, so they borrow informally at high interest and cannot invest in growth. Digital payments and GST now create records of every sale and payment, letting banks and fintechs judge cash flows and approve small loans quickly. Although data gaps, exclusion of informal firms and privacy remain concerns, careful cash-flow lending could bring millions of small firms into formal finance.

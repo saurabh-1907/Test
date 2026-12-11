@@ -1592,18 +1592,21 @@ None of this means the costs are unavoidable. Cities that plant trees, use refle
 
 ## Section V: Descriptive English
 
-**Time: 45 minutes · Marks: 30 · Answers are to be typed.**
-*(The marks split between the two tasks is an assumption for practice; the notification does not give it.)*
+**Time: 45 minutes · Marks: 30 · Answers are to be typed.** Format: two short essays (10 marks each) and one précis (10 marks).
 
-**Q.1 Essay (15 marks).** Write an essay of **250–300 words** on **any one** of the following topics:
+**Q.1 Essay (10 marks).** Write a short essay of about **150–200 words** on **any one** of the following:
 
-(a) Retail inflation crossed 6% in October 2026 and the RBI has raised the repo rate twice since. Discuss the causes of the rise in inflation and whether higher interest rates are the right response.
+(a) Retail inflation crossed 6% in October 2026 and the RBI has raised the repo rate twice since. Are higher interest rates the right response?
 
-(b) Digital payments have made banking easier for millions of Indians, but have also made them targets of new kinds of fraud. How can India balance convenience with safety?
+(b) Extreme heat is becoming an economic risk, not just a health risk. What should employers in India do about it?
 
-(c) Extreme heat is becoming an economic risk, not just a health risk. What should governments and employers in India do about it?
+**Q.2 Essay (10 marks).** Write a short essay of about **150–200 words** on **any one** of the following:
 
-**Q.2 Précis (15 marks).** Write a précis of the following passage in about **one-third** of its length (about 80 words) and give it a suitable title.
+(a) Digital payments have made banking easier for millions of Indians but have also exposed them to new kinds of fraud. How can India balance convenience with safety?
+
+(b) Should government jobs require a minimum period of service in rural areas?
+
+**Q.3 Précis (10 marks).** Write a précis of the following passage in about **one-third** of its length (about 80 words) and give it a suitable title.
 
 > Small and medium enterprises employ a very large share of India's workforce, yet many of them struggle to obtain formal credit. Banks often hesitate to lend to them because these firms rarely have audited accounts, property to offer as collateral or a long credit history. As a result, many owners turn to moneylenders or informal sources that charge far higher interest, which leaves them with little money to invest in machines, training or new markets. In recent years, the spread of digital payments and the Goods and Services Tax has begun to change this picture. Every invoice raised and every payment received now leaves a digital record. Lenders can use these records to judge how steady a firm's sales are and how reliably it pays its suppliers, even if it owns no land or buildings. Several banks and fintech companies have started offering loans based on such cash-flow data, often approving small loans within days instead of weeks. The approach is not without risks: data can be incomplete, firms in the informal economy may still be left out, and lenders must protect the privacy of the information they use. But if these concerns are handled with care, cash-flow-based lending could bring millions of small businesses into the formal financial system and help them grow.
 

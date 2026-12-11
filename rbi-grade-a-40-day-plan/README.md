@@ -15,7 +15,7 @@ See also: [Target score plan](TARGET_SCORE_PLAN.md) · [Sample Paper 1 (PDF)](sa
 | Quantitative Aptitude + DI | 50 | 45 min | ~1.1 |
 | English Language | 20 | 15 min | ~1.3 |
 | General Awareness | 50 | 30 min | ~1.7 |
-| Descriptive English (typed) | 30 | 45 min | essay / précis / letter |
+| Descriptive English (typed, same day) | 30 | 45 min | 2 short essays (10 each) + 1 précis (10) |
 | **Total written** | **200** | **3 h** | |
 
 - Negative marking: −1/3 of a mark per wrong answer, so aim for 85%+ accuracy, not maximum attempts.

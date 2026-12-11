@@ -89,7 +89,7 @@ That adds up to roughly **160–165 / 240 (about 67–69%)**, a reasonable estim
 | **Quant** (45 min) | ~54 s per question | Approximation, series and quadratics first (about 10 min) → arithmetic → DI sets with clean numbers | Skip a DI set if its first question takes more than 2 minutes |
 | **English** (15 min) | ~45 s per question | Idioms, fillers, error spotting → para jumble → RC last | Don't read the whole RC passage twice; read the questions first |
 | **GA** (30 min) | ~36 s per question | One pass: answer what you know immediately, mark doubtful ones, come back | No blind guesses |
-| **Descriptive** (45 min) | Essay ~25 min, précis ~17 min, review 3 min | Plan the essay for 3–4 minutes before typing | Stay within word limits |
+| **Descriptive** (45 min, same day) | 2 short essays ~14 min each, précis ~14 min, review 3 min | Spend 2 minutes planning each essay before typing | Stay within word limits |
 
 ---
 
