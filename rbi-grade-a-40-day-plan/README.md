@@ -3,7 +3,7 @@
 **Exam:** Mon 18 Jan 2027 (CBT) · **Start:** Thu 10 Dec 2026 · **Budget:** 4 hours a day, 100–150 questions a day
 **Travel window:** 17 Dec to ~15 Jan at home, so most practice runs on phone or laptop through mock-test apps.
 
-See also: [General Awareness study guide](GA_STUDY_GUIDE.md) · [GA guide PDF](RBI_Grade_A_GA_Study_Guide_v2.pdf) · [Pay and perks](PAY_AND_PERKS.md)
+See also: [Sample Paper 1 (PDF)](sample-paper-1/SAMPLE_PAPER_1.pdf) · [Solutions (PDF)](sample-paper-1/SAMPLE_PAPER_1_SOLUTIONS.pdf) · [General Awareness study guide](GA_STUDY_GUIDE.md) · [GA guide PDF](RBI_Grade_A_GA_Study_Guide_v2.pdf) · [Pay and perks](PAY_AND_PERKS.md)
 
 ---
 
