@@ -225,3 +225,6 @@ Buy **one** paid series and use the free mocks from the others.
 - Never skip mock analysis.
 - Practise descriptive answers **by typing**, not by hand.
 - Revise GA every week. Current affairs not revised are lost.
+
+
+https://cdn.testbook.com/1796197666328-RBI%20Grade%20A%20Question%20Paper.pdf/1796197667.pdf
